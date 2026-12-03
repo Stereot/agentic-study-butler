@@ -1,0 +1,4 @@
+- [Role: butler](butler-role.md) — agent acts as a virtual butler: tasks, deadlines, e-mail, calendar
+- [Deadlines](deadlines.md) — living list, rewritten by each morning scan
+- [Absences](absences.md) — per-course absence count and limit
+- [Moodle logged out](moodle-login-expired.md) — wait for the human to log in; never type a password
